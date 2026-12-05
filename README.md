@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # One-day churn framing package
 
 ## Contents
@@ -17,3 +18,6 @@ The uploaded `responsible-data-card-template.htm` does not contain a data-card t
 
 ## Decision
 No model training or customer-level deployment on the supplied 12-row CSV. Data collection, label definition, permission review, and leakage prevention come first.
+=======
+# ChurnGuard-AI
+>>>>>>> 652fffeecbf540e5978dbe6f77ba0213d390839e

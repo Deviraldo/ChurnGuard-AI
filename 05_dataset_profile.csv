@@ -1,0 +1,8 @@
+column,dtype,missing_count,unique_count
+customer_id,object,0,12
+tenure_months,int64,0,12
+support_tickets,int64,0,6
+monthly_spend_inr,int64,0,5
+last_login_days,int64,0,11
+plan_type,object,0,3
+churned,int64,0,2
